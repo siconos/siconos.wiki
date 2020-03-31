@@ -9,8 +9,8 @@ Do not also to open a new wiki pages for discussion or use  gitter siconos forum
 * Improve use of siconos as a library. Siconos error handling. [Issue #97](https://github.com/siconos/siconos/issues/97)
 
 ### Numerics
-
 * Implement infinite bounds in Relay [Issue #17](https://github.com/siconos/siconos/issues/17)
+* Implementation of Mixed FC3D in place of generic Mechanical system
 
 ### Kernel
 
