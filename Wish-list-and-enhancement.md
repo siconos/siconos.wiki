@@ -25,5 +25,9 @@ Do not also to open a new wiki pages for discussion or use  gitter siconos forum
 
 
 ### Mechanics
+* Reading and completing the documentation of mechanics interface [Issue #248](https://github.com/siconos/siconos/issues/248)
 * Force calculation utilities [Issue #167](https://github.com/siconos/siconos/issues/167)
 * File format discussion [Issue #153](https://github.com/siconos/siconos/issues/153)
+
+### Control
+* Reading and completing the documentation of mechanics interface [Issue #248](https://github.com/siconos/siconos/issues/248)
