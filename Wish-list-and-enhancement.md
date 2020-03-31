@@ -7,7 +7,11 @@ Do not also to open a new wiki pages for discussion or use  gitter siconos forum
 ### General
 
 * Improve use of siconos as a library. Siconos error handling. [Issue #97](https://github.com/siconos/siconos/issues/97)
+* Swig wrappers splitting and without directors [Issue #289](https://github.com/siconos/siconos/issues/289)
 
+### CI/port/packages
+* Serialization build and test is missing in travis [Issue #290](https://github.com/siconos/siconos/issues/290)
+* [windows] port of Siconos [Issue #269](https://github.com/siconos/siconos/issues/269)
 ### Numerics
 * Rework NEWTONMIN solver [Issue #175](https://github.com/siconos/siconos/issues/175)
 * Merge all Newton loops [Issue #168](https://github.com/siconos/siconos/issues/168)
