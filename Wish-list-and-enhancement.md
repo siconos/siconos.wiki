@@ -6,7 +6,7 @@ Do not also to open a new wiki pages for discussion or use  gitter siconos forum
 
 ### General
 
-* Improve use of siconos as a library. Siconos error handling. #97
+* Improve use of siconos as a library. Siconos error handling. [Issue #97](https://github.com/siconos/siconos/issues/97)
 
 
 
