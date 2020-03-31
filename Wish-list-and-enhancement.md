@@ -19,6 +19,8 @@ Do not also to open a new wiki pages for discussion or use  gitter siconos forum
 
 * SiconosVector implementation [Issue #127](https://github.com/siconos/siconos/issues/127)
 
+* Ergonomics of SiconosVector initialization[Issue #145](https://github.com/siconos/siconos/issues/145)
+
 * [Kernel] use sundials integrators (CVODE and ARKode) as OSI for EventDriven Strategy instead of odepack [Issue #23](https://github.com/siconos/siconos/issues/23)
 
 * [Kernel] Do not selfthrow if Lsodar fails [Issue #44](https://github.com/siconos/siconos/issues/44)
