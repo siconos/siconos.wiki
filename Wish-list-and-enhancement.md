@@ -9,11 +9,14 @@ Do not also to open a new wiki pages for discussion or use  gitter siconos forum
 * Improve use of siconos as a library. Siconos error handling. [Issue #97](https://github.com/siconos/siconos/issues/97)
 
 ### Numerics
+* Rework NEWTONMIN solver [Issue #175](https://github.com/siconos/siconos/issues/175)
+* Merge all Newton loops [Issue #168](https://github.com/siconos/siconos/issues/168)
 * Implement infinite bounds in Relay [Issue #17](https://github.com/siconos/siconos/issues/17)
 * Implementation of Mixed FC3D in place of generic Mechanical system
 
 ### Kernel
-
+* Coupling NewtonEulerDS with nonlinear links (spring, dashpot, ...) [Issue #185](https://github.com/siconos/siconos/issues/185)
+* One Step NS problem "blocks" computation [Issue #184](https://github.com/siconos/siconos/issues/184)
 * SiconosVector implementation [Issue #127](https://github.com/siconos/siconos/issues/127)
 * Ergonomics of SiconosVector initialization[Issue #145](https://github.com/siconos/siconos/issues/145)
 * [Kernel] use sundials integrators (CVODE and ARKode) as OSI for EventDriven Strategy instead of odepack [Issue #23](https://github.com/siconos/siconos/issues/23)
