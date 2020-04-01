@@ -13,6 +13,7 @@ Do not also to open a new wiki pages for discussion or use  gitter siconos forum
 * Serialization build and test is missing in travis [Issue #290](https://github.com/siconos/siconos/issues/290)
 * [windows] port of Siconos [Issue #269](https://github.com/siconos/siconos/issues/269)
 ### Numerics
+* Use OOQP to solve QP. Ex remove ql0001_ from the siconos sources [Issue #251](https://github.com/siconos/siconos/issues/251)
 * Rework NEWTONMIN solver [Issue #175](https://github.com/siconos/siconos/issues/175)
 * Merge all Newton loops [Issue #168](https://github.com/siconos/siconos/issues/168)
 * Implement infinite bounds in Relay [Issue #17](https://github.com/siconos/siconos/issues/17)
