@@ -34,10 +34,12 @@ Do not also to open a new wiki pages for discussion or use  gitter siconos forum
 
 
 ### Mechanics
-* move occ under collision (transfer mechanisms into mechanics usinf mechanics_hdf5) [Issue #234](https://github.com/siconos/siconos/issues/234)
+* move occ/mechanisms under collision (transfer mechanisms into mechanics using mechanics_hdf5) [Issue #234](https://github.com/siconos/siconos/issues/234)
 
    Part of this work has already been done (see the watch escapement mechanism).
-   We are now waiting to test on serious benchmarks of circuits breakers.
+   We are now waiting to test on serious benchmarks of circuit breakers.
+
+* tests are needed for mechanics_io and vview [Issue #260](https://github.com/siconos/siconos/issues/260)
 * Reading and completing the documentation of mechanics interface [Issue #248](https://github.com/siconos/siconos/issues/248)
 * Force calculation utilities [Issue #167](https://github.com/siconos/siconos/issues/167)
 * File format discussion [Issue #153](https://github.com/siconos/siconos/issues/153)
