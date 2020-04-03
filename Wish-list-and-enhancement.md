@@ -20,6 +20,8 @@ Do not also to open a new wiki pages for discussion or use  gitter siconos forum
 * Implementation of Mixed FC3D in place of generic Mechanical system
 
 ### Kernel
+
+* High level [PR nsds #264](https://github.com/siconos/siconos/pull/264)
 * Coupling NewtonEulerDS with nonlinear links (spring, dashpot, ...) [Issue #185](https://github.com/siconos/siconos/issues/185)
 * One Step NS problem "blocks" computation [Issue #184](https://github.com/siconos/siconos/issues/184)
 * SiconosVector implementation [Issue #127](https://github.com/siconos/siconos/issues/127)
