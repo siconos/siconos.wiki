@@ -21,7 +21,9 @@ Do not also to open a new wiki pages for discussion or use  gitter siconos forum
 
 ### Kernel
 
-* High level [PR nsds #264](https://github.com/siconos/siconos/pull/264)
+* High level nsds [PR #264](https://github.com/siconos/siconos/pull/264)
+
+   [see details here](https://github.com/siconos/siconos/wiki/High-level-formulation-for-NSDS)
 * Coupling NewtonEulerDS with nonlinear links (spring, dashpot, ...) [Issue #185](https://github.com/siconos/siconos/issues/185)
 * One Step NS problem "blocks" computation [Issue #184](https://github.com/siconos/siconos/issues/184)
 * SiconosVector implementation [Issue #127](https://github.com/siconos/siconos/issues/127)
